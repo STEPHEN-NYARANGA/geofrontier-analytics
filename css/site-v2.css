@@ -813,3 +813,225 @@
   .learning-radar-uav-boundary { padding:27px 25px; }
   .learning-radar-uav-action { align-items:flex-start; flex-direction:column; gap:12px; }
 }
+
+
+/* Editorial geospatial layout refinement — 29 November 2026
+   Light typography, thin rules and meaningful subject groups replace the
+   generic coloured card treatment. Documentary media and approved hero/footer
+   videos remain unchanged. */
+
+/* Learning modules and scoped assignments now read like a professional guide. */
+.learning-radar-uav-list,.entry-offers-list {
+  display:block;
+  border-bottom:1px solid #b4c8b9;
+}
+.learning-radar-uav-item,.entry-offers-item {
+  display:grid;
+  grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);
+  gap:clamp(28px,5vw,84px);
+  padding:35px 4px 39px;
+  border-top:1px solid #b4c8b9;
+  align-items:start;
+}
+.learning-radar-uav-topic,.entry-offers-topic { padding-right:10px; }
+.learning-radar-uav-topic span,.entry-offers-topic span {
+  display:block;
+  margin-bottom:12px;
+  font:700 12px/1.5 var(--sans);
+  letter-spacing:.025em;
+  color:#346c5e;
+}
+.learning-radar-uav-topic h3,.entry-offers-topic h3 {
+  font:400 clamp(28px,3vw,39px)/1.2 var(--serif);
+  color:#153f3c;
+  margin:0;
+}
+.learning-radar-uav-content p,.entry-offers-description p {
+  font-size:15px;
+  line-height:1.88;
+  margin:0 0 16px;
+}
+.learning-radar-uav-content ul {
+  margin:13px 0 17px;
+  padding-left:20px;
+  line-height:1.84;
+  font-size:14px;
+}
+.learning-radar-uav-content li {margin-bottom:7px;}
+.learning-radar-uav-content .learning-module-outcome {
+  border-left:2px solid #9db5a4;
+  padding:10px 0 10px 17px;
+  color:#48675a;
+  font-size:13px;
+  margin-top:20px;
+}
+.entry-offers-description .inline-link {display:inline-block;margin-top:7px;}
+.learning-radar-uav-boundary {
+  margin-top:35px;
+  background:transparent;
+  border-top:1px solid #a7bfae;
+  border-bottom:1px solid #a7bfae;
+  padding:29px 4px;
+}
+.learning-radar-uav-boundary h3 {font-size:27px;}
+
+/* On other pages, preserve the grid but remove decorative boxes, hover jumps,
+   repeated alternating colours, fixed card heights and heavy outlines. */
+.focus-home-grid,
+.identity-grid,
+.purpose-grid,
+.education-home-cards,
+.expertise-grid,
+.editorial-tiles,
+.learning-project-grid,
+.learning-resource-grid,
+.resources-grid,
+.monitor-delivery-grid,
+.monitor-source-grid,
+.forecast-steps,
+.forecast-experiment-grid,
+.forecast-assurance-grid,
+.engagement-grid,
+.delivery-grid,
+.brief-grid,
+.partner-grid,
+.learning-safety-grid,
+.media-credits-grid {
+  column-gap:clamp(20px,3vw,45px);
+  row-gap:30px;
+}
+.focus-home-grid article,
+.identity-section .identity-grid article,
+.purpose-grid article,
+.education-home-cards>a,
+.expertise-grid>.expertise-tile,
+.editorial-tiles>a,
+.learning-project-grid article,
+.learning-resource-grid article,
+.resources-grid article,
+.monitor-delivery-grid article,
+.forecast-steps article,
+.forecast-experiment-grid article,
+.forecast-assurance-grid article,
+.engagement-grid article,
+.delivery-grid article,
+.brief-grid article,
+.partner-grid article,
+.learning-safety-grid article,
+.media-credit-entry {
+  background:transparent;
+  border:0;
+  border-top:1px solid #a8c0b2;
+  box-shadow:none;
+  border-radius:0;
+  padding:22px 0 12px;
+  min-height:0;
+}
+.identity-section .identity-grid article:nth-child(n),
+.purpose-grid article:nth-child(n),
+.education-home-cards>a:nth-child(n),
+.learning-project-grid article:nth-child(n),
+.learning-safety-grid article:nth-child(n),
+.focus-home-grid article:nth-child(n) {
+  background:transparent;
+}
+.identity-section .identity-grid article,
+.identity-section .identity-grid article p,
+.identity-section .identity-grid article h3 {
+  color:#214742;
+}
+.identity-section .identity-grid article:first-child {
+  border-top-color:#739989;
+}
+.expertise-grid>.expertise-tile:hover,
+.learning-project-grid article:hover,
+.education-home-cards>a:hover,
+.editorial-tiles>a:hover {
+  box-shadow:none;
+  transform:none;
+  border-color:#5d927d;
+}
+.expertise-grid>.expertise-tile { transition:border-color .15s ease; }
+.expertise-grid .tile-icon {font-size:22px;opacity:.7;margin-bottom:14px;}
+.expertise-grid .tile-link,
+.education-home-cards .tile-read,
+.editorial-tiles .tile-read {font-size:13px;}
+.learning-project-grid article>span,
+.education-home-cards>a>span:first-child,
+.identity-kicker,.purpose-kicker,
+.forecast-experiment-grid article>span {
+  letter-spacing:.035em;
+  font-size:12px;
+}
+.learning-project-grid h3,
+.education-home-cards h3,
+.resources-grid h3 {margin-top:14px;}
+.learning-safety-grid article,
+.learning-resource-grid article,
+.monitor-delivery-grid article {border-top-width:1px;}
+.learning-stages {gap:24px;}
+.learning-stages article {
+  background:transparent;
+  border:0;
+  border-top:1px solid rgba(207,231,217,.55);
+  min-height:0;
+  padding:23px 0 10px;
+}
+.learning-stages article>span{letter-spacing:.04em;margin-bottom:16px;}
+.learning-stages p{font-size:14px;}
+.media-credits-grid {row-gap:14px;}
+.media-credit-entry h2 {font-size:25px;}
+.media-credit-entry .media-license {font-size:12px;}
+.source-visual-card {
+  border:0;
+  background:transparent;
+}
+.source-visual-card figcaption {
+  padding:18px 0 5px;
+}
+.source-visual-card .source-media-tag {
+  font-size:10px;
+  letter-spacing:.04em;
+}
+.contact-topics {gap:7px 18px;}
+.contact-topics span {
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:5px 0;
+  font-size:13px;
+  border-bottom:1px solid #a7c0b1;
+}
+/* Keep one emphasis surface for actual contact information and retain
+   tables, imagery and technical safety notes where a container is functional. */
+.contact-panel {border-left:3px solid #6e9a84;}
+.section-label {letter-spacing:.065em;}
+
+/* Responsive editorial rows: no clipped body copy or fixed-height cards. */
+@media(max-width:900px){
+  .learning-radar-uav-item,.entry-offers-item {
+    grid-template-columns:1fr;
+    gap:18px;
+    padding:28px 0 31px;
+  }
+  .learning-radar-uav-topic h3,.entry-offers-topic h3 {
+    font-size:clamp(27px,5vw,34px);
+  }
+  .identity-grid,.purpose-grid,.education-home-cards,
+  .editorial-tiles,.learning-project-grid,.learning-resource-grid,
+  .resources-grid,.forecast-steps,.forecast-experiment-grid,
+  .media-credits-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:680px){
+  .identity-grid,.purpose-grid,.education-home-cards,
+  .expertise-grid,.editorial-tiles,.learning-project-grid,
+  .learning-resource-grid,.resources-grid,.forecast-steps,
+  .monitor-delivery-grid,.forecast-experiment-grid,
+  .forecast-assurance-grid,.engagement-grid,.delivery-grid,
+  .brief-grid,.partner-grid,.learning-safety-grid,
+  .media-credits-grid {grid-template-columns:1fr;}
+  .learning-radar-uav-boundary {padding:25px 0;}
+}
+@media(prefers-reduced-motion:reduce){
+  .expertise-grid>.expertise-tile {transition:none;}
+}
