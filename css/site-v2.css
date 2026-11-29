@@ -1035,3 +1035,60 @@
 @media(prefers-reduced-motion:reduce){
   .expertise-grid>.expertise-tile {transition:none;}
 }
+
+
+/* Final editorial pass: avoid simulated illustration panels and repeated chips. */
+.focus-grid {gap:clamp(22px,3.5vw,48px);}
+.focus-panel {
+  border:0;
+  border-top:1px solid #91ac9d;
+  background:transparent;
+  box-shadow:none;
+  overflow:visible;
+  min-height:0;
+}
+.focus-visual,
+.focus-visual-earth,
+.focus-visual-radar,
+.focus-visual-data {
+  height:auto;
+  min-height:0;
+  overflow:visible;
+  display:block;
+  background:none;
+  padding:20px 0 2px;
+  color:#316958;
+}
+.focus-visual::before,
+.focus-visual::after {display:none;}
+.focus-visual .focus-label {
+  font-size:12px;
+  line-height:1.5;
+  letter-spacing:.035em;
+  font-weight:700;
+}
+.focus-body {
+  min-height:0;
+  padding:8px 0 12px;
+  gap:0;
+}
+.focus-body h3 {font-size:clamp(26px,2.5vw,32px);}
+.focus-body a {margin-top:12px;}
+.expertise-tile .tile-icon {display:none;}
+.source-media-tag {display:none;}
+.sector-brief {
+  background:transparent;
+  border:0;
+  border-top:1px solid #b6cabd;
+  padding:22px 0 0;
+  margin-top:25px;
+}
+.service-detail-extra .service-limit {
+  background:transparent;
+  border-left:2px solid #95b09f;
+  padding:6px 0 6px 17px;
+}
+@media(max-width:680px){
+  .focus-grid {grid-template-columns:1fr;}
+  .focus-panel {min-height:0;}
+}
