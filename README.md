@@ -8,7 +8,7 @@ Live URL (after GitHub Pages deployment): https://stephen-nyaranga.github.io/geo
 
 | Page | Purpose |
 | --- | --- |
-| `index.html` | Company introduction, mission and vision, core capabilities, focus areas, links to other pages |
+| `index.html` | Short homepage: hero, two specialist entry services, six capability areas, founder introduction, the independent forecasting example and a contact call to action |
 | `services.html` | Earth observation, GPS/GNSS field positioning, InSAR, climate analytics, forecasting and monitoring, data/AI; methods, deliverables, limitations and engagements |
 | `monitoring.html` | Proposed flood monitoring, ENSO and La Niña climate-driver monitoring, subseasonal forecasts, drought, extreme heat and environmental observation. Explicitly separates analytical support from official warnings. |
 | `education.html` | Proposed Earth observation and AI learning pathways for primary and secondary schools, TVET institutions, colleges, universities and educators, with safeguarding and no accreditation claims. |
@@ -17,7 +17,7 @@ Live URL (after GitHub Pages deployment): https://stephen-nyaranga.github.io/geo
 | `insights.html` | Original technical explainers, links to data sources, a glossary and the independent forecasting initiative |
 | `forecasting.html` | An explicitly attributed, independent ECMWF AI Weather Quest competition project by the founder, with methods, reported results and limitations. It is not GeoFrontier client work or a commercial forecasting product. |
 | `about.html` | Proposed mission, vision, strategic goals, company values, founder, unfilled team and leadership, business readiness |
-| `contact.html` | Enquiry guidance, partnership pathways, founder's existing professional contact route and current business-status notice |
+| `contact.html` | Enquiry guidance, partnership pathways, LinkedIn as the interim contact route and current business-status notice |
 | `privacy.html` | Accurate website information and privacy notice |
 | `media-credits.html` | Scientific images, source links, usage notes and a transparent documentary media register |
 | `sitemap.xml` | Current pages for discovery |
@@ -33,10 +33,11 @@ Live URL (after GitHub Pages deployment): https://stephen-nyaranga.github.io/geo
 - `.github/workflows/media-cache.yml` — optional media caching workflow using a trusted GitHub runner
 - `docs/GNSS_AND_MEDIA_IMPLEMENTATION.md` — page-by-page placement, links and code examples
 
-The homepage's Apollo 17 Earth photograph is linked with NASA public-domain credit and a source URL. The founder portrait comes from the founder's own public website.
+The homepage's Apollo 17 Earth photograph is linked with NASA public-domain credit and a source URL. The founder portrait comes from the founder's own public website; CSS crops it so only the founder is shown.
 
 ## Editorial safeguards
 
+- **Do not publish personal email addresses or phone numbers.** LinkedIn is the interim contact route until a dedicated GeoFrontier email address and domain are set up.
 - **Do not publish PhD work or portray the founder's personal research as GeoFrontier client contracts.** The single forecasting initiative is displayed by the founder's explicit request and prominently labelled independent competition work.
 - The business is described as **in development**, not incorporated or procurement-qualified unless this can be verified.
 - Founder: Stephen Nyaranga. Team and Leadership positions must remain unfilled until confirmed.
